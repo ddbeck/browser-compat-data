@@ -473,28 +473,28 @@
             }
           }
         },
-        "shorthand_5_properties": {
+        "shorthand_4_properties": {
           "__compat": {
-            "description": "Shorthand includes `transition-behavior`",
-            "spec_url": "https://drafts.csswg.org/css-transitions-2/#transition-shorthand-property",
-            "tags": [
-              "web-features:transition-behavior"
-            ],
+            "description": "Shorthand excludes `transition-behavior` (Shorthand for `transition-property`, `transition-duration`, `transition-timing-function`, and `transition-delay`)",
+            "spec_url": "https://drafts.csswg.org/css-transitions/#transition-shorthand-property",
             "support": {
               "chrome": {
-                "version_added": "117"
+                "version_added": "1",
+                "version_removed": "117"
               },
               "chrome_android": "mirror",
               "edge": "mirror",
               "firefox": {
-                "version_added": "129"
+                "version_added": "4",
+                "version_removed": "129"
               },
               "firefox_android": "mirror",
               "oculus": "mirror",
               "opera": "mirror",
               "opera_android": "mirror",
               "safari": {
-                "version_added": "17.4"
+                "version_added": "3.1",
+                "version_removed": "17.4"
               },
               "safari_ios": "mirror",
               "samsunginternet_android": "mirror",
@@ -504,7 +504,7 @@
             "status": {
               "experimental": false,
               "standard_track": true,
-              "deprecated": false
+              "deprecated": true
             }
           }
         },
